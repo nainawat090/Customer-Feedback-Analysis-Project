@@ -1,0 +1,21 @@
+feedback_id,customer_id,feedback_text,feedback_source,created_date,cleaned_text,sentiment
+1,101,Payment was deducted but course is still locked,Ticket,2024-01-12,payment deducted course still locked,NEUTRAL
+2,102,Great content and very helpful instructors,Review,2024-01-13,great content helpful instructor,POSITIVE
+3,103,App crashes every time I try to open it,Ticket,2024-01-14,app crash every time try open,NEUTRAL
+4,104,Videos are good but audio quality is poor,Survey,2024-01-15,video good audio quality poor,POSITIVE
+5,105,I cannot access my account after update,Ticket,2024-01-16,access account update,NEUTRAL
+6,106,Customer support resolved my issue quickly,Review,2024-01-17,customer support resolved issue quickly,POSITIVE
+7,107,Refund not received even after 10 days,Ticket,2024-01-18,refund received even day,NEUTRAL
+8,108,The app is extremely slow and keeps freezing,Review,2024-01-19,app extremely slow keep freezing,NEGATIVE
+9,109,"Terrible experience, nothing works properly",Survey,2024-01-20,terrible experience nothing work properly,NEGATIVE
+10,110,I am very unhappy with the recent update,Review,2024-01-21,unhappy recent update,NEGATIVE
+11,111,"Login fails every time, this is frustrating",Ticket,2024-01-22,login fails every time frustrating,NEGATIVE
+12,112,Worst customer service I have ever experienced,Survey,2024-01-23,worst customer service ever experienced,NEUTRAL
+13,113,The course content is outdated and poorly explained,Review,2024-01-24,course content outdated poorly explained,NEGATIVE
+14,114,My account was blocked without any reason,Ticket,2024-01-25,account blocked without reason,NEUTRAL
+15,115,"Excellent platform, very smooth experience",Review,2024-01-26,excellent platform smooth experience,POSITIVE
+16,116,"I regret purchasing this course, waste of money",Survey,2024-01-27,regret purchasing course waste money,NEGATIVE
+17,117,App crashes constantly after the latest update,Ticket,2024-01-28,app crash constantly latest update,POSITIVE
+18,118,Support team never responds to my emails,Ticket,2024-01-29,support team never responds email,NEUTRAL
+19,119,Really impressed with the quality and features,Review,2024-01-30,really impressed quality feature,POSITIVE
+20,120,Payment failed multiple times and money was deducted,Ticket,2024-01-31,payment failed multiple time money deducted,NEGATIVE

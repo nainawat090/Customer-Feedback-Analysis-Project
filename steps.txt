@@ -1,0 +1,61 @@
+uv init
+
+Create venv 
+
+.venv\Scripts\activate
+
+requirements.txt
+
+uv add -r requirements.txt
+
+data/processed
+
+data > raw > feedback_sample.csv
+
+src/
+├── __init__.py
+├── config.py
+├── data_loader.py
+├── preprocessing.py
+├── feature_engineering.py
+├── sentiment_model.py
+├── issue_classifier.py
+├── priority_engine.py
+└── api.py
+
+
+customer-feedback-system/
+└── src/
+    ├── data_loader.py   
+    └── api.py 
+
+src > config.py
+
+notebook > data_exploration.ipynb
+---------------------------------------------------------------------
+
+src > preprocessing > text_cleaner.py
+
+notebook > 02_text_preprocessing.ipynb
+
+------------------------------------------------------------------------
+
+notebook > b.ipynb (✔ Trained sentiment model
+✔ Model evaluation results
+✔ Saved model artifact)
+
+--------------------------------------------------------------------
+
+config.py updated with priority rules & actions
+
+issue_classifier.py → handles issue detection, priority, recommended action
+
+api.py → integrates sentiment + issue + priority
+
+03_issue_priority.ipynb → notebook to test issue classification and priority logic
+
+feedback_with_priority.csv → processed dataset with all info
+
+-----------------------------------
+api load balancing and latency solution
+-----------------------------------
